@@ -1,7 +1,12 @@
-import React  from "react";
+import React from "react";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
-import Navbar  from "./components/Navbar";
+import Navbar from "./components/Navbar";
 
+// Import halaman-halaman yang dibutuhkan
+import Home from "./pages/Home";
+import About from "./pages/About";
+import Portofolio from "./pages/Portofolio";
+import Contact from "./pages/Contact";
 
 const App = () => {
   return (
@@ -17,7 +22,7 @@ const App = () => {
         </Routes>
       </div>
     </Router>
-  )
-}
+  );
+};
 
 export default App;

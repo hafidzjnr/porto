@@ -1,0 +1,153 @@
+/* --- GLOBAL STYLES --- */
+:root {
+  --bg-color: #0b1120; /* Dark blue background */
+  --text-color: #f8f9fa;
+  --accent-blue: #00d2ff;
+  --accent-purple: #9c27b0;
+  --glass-bg: rgba(255, 255, 255, 0.05);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --neon-shadow: 0 0 10px rgba(0, 210, 255, 0.5), 0 0 20px rgba(156, 39, 176, 0.3);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif; /* Pastikan font Poppins terinstal atau gunakan sans-serif default */
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* --- LAYOUT HALAMAN --- */
+.content-container {
+  padding: 4rem 10%;
+  min-height: 100vh;
+}
+
+section {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* --- HOME/HERO SECTION --- */
+.hero-section {
+  text-align: center;
+  padding: 6rem 0;
+}
+
+.hero-title {
+  font-size: 4rem;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+  color: var(--text-color);
+}
+
+.hero-title span.name {
+  color: var(--accent-purple);
+  text-shadow: 0 0 15px rgba(156, 39, 176, 0.7);
+}
+
+.hero-tagline {
+  font-size: 1.25rem;
+  color: #ccc;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* --- PORTOFOLIO SECTION --- */
+.porto-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.filter-button {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 4rem;
+}
+
+.filter-button button {
+  padding: 0.8rem 1.8rem;
+  border: 1px solid var(--glass-border);
+  background-color: var(--glass-bg);
+  color: #fff;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.filter-button button:hover,
+.filter-button button.active {
+  background-color: var(--accent-blue);
+  color: var(--bg-color);
+  border-color: var(--accent-blue);
+  box-shadow: 0 0 15px rgba(0, 210, 255, 0.6);
+}
+
+/* --- PROJECT GRID & NEON CARD --- */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 2.5rem;
+}
+
+.project-card {
+  background: var(--glass-bg);
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--glass-border);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  border-color: rgba(0, 210, 255, 0.4);
+  box-shadow: var(--neon-shadow);
+}
+
+.project-card-image img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.project-card-content {
+  padding: 2rem;
+}
+
+.project-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.8rem;
+  color: #fff;
+}
+
+.project-card p {
+  color: #bbb;
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+  min-height: 3.6em; /* Menjaga konsistensi tinggi deskripsi */
+}
+
+.project-tech-stack {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+}
+
+.tech-icon {
+  font-size: 1.8rem;
+  color: var(--accent-blue);
+  filter: drop-shadow(0 0 5px rgba(0, 210, 255, 0.6));
+}

@@ -5,9 +5,9 @@ import ProjectCard from "../components/ProjectCard";
 const Portofolio = () => {
   const [filter, setFilter] = useState("All");
 
-  //logika filter project
+  // logika filter project diperbaiki
   const filteredProjects = projects.filter(project => {
-    filter === 'All' ? true : project.category === filter
+    return filter === 'All' ? true : project.category === filter;
   });
 
   return (
@@ -18,6 +18,7 @@ const Portofolio = () => {
       <div className="filter-button">
         <button onClick={() => setFilter("All")}>Semua</button>
         <button onClick={() => setFilter("Web Dev")}>Web Dev</button>
+        <button onClick={() => setFilter("IoT")}>IoT</button>
         <button onClick={() => setFilter("Data Science")}>Data Science</button>
       </div>
 
